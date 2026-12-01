@@ -7306,3 +7306,4 @@
 {"ts": "12/01/2026 17:50:24", "type": "quota_shrunk", "office": "FTO", "officeName": "火炭", "date": "2026-12-08", "weekday": "周二", "slot": "R", "from": "y", "to": "r"}
 {"ts": "12/01/2026 18:05:20", "type": "quota_shrunk", "office": "RTK", "officeName": "將軍澳", "date": "2026-12-03", "weekday": "周四", "slot": "R", "from": "y", "to": "r"}
 {"ts": "12/01/2026 19:25:19", "type": "quota_shrunk", "office": "YLO", "officeName": "元朗", "date": "2026-12-03", "weekday": "周四", "slot": "R", "from": "y", "to": "r"}
+{"ts": "12/01/2026 20:15:23", "type": "quota_shrunk", "office": "RTK", "officeName": "將軍澳", "date": "2026-12-02", "weekday": "周三", "slot": "R", "from": "y", "to": "r"}
