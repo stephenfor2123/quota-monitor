@@ -7316,3 +7316,4 @@
 {"ts": "12/01/2026 20:40:25", "type": "quota_shrunk", "office": "RTK", "officeName": "將軍澳", "date": "2026-12-08", "weekday": "周二", "slot": "R", "from": "y", "to": "r"}
 {"ts": "12/01/2026 20:45:23", "type": "quota_released", "office": "RKO", "officeName": "長沙灣", "date": "2026-12-03", "weekday": "周四", "slot": "R", "from": "r", "to": "y"}
 {"ts": "12/01/2026 20:45:23", "type": "quota_released", "office": "RTK", "officeName": "將軍澳", "date": "2026-12-08", "weekday": "周二", "slot": "R", "from": "r", "to": "y"}
+{"ts": "12/01/2026 20:50:23", "type": "quota_shrunk", "office": "RKO", "officeName": "長沙灣", "date": "2026-12-03", "weekday": "周四", "slot": "R", "from": "y", "to": "r"}
