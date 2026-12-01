@@ -7190,3 +7190,5 @@
 {"ts": "12/01/2026 12:20:24", "type": "quota_shrunk", "office": "RKO", "officeName": "長沙灣", "date": "2026-12-09", "weekday": "周三", "slot": "R", "from": "y", "to": "r"}
 {"ts": "12/01/2026 12:25:20", "type": "quota_shrunk", "office": "FTO", "officeName": "火炭", "date": "2026-12-04", "weekday": "周五", "slot": "R", "from": "y", "to": "r"}
 {"ts": "12/01/2026 12:25:20", "type": "quota_shrunk", "office": "RKO", "officeName": "長沙灣", "date": "2026-12-10", "weekday": "周四", "slot": "R", "from": "y", "to": "r"}
+{"ts": "12/01/2026 12:30:28", "type": "quota_released", "office": "FTO", "officeName": "火炭", "date": "2026-12-04", "weekday": "周五", "slot": "R", "from": "r", "to": "y"}
+{"ts": "12/01/2026 12:30:28", "type": "quota_released", "office": "RKO", "officeName": "長沙灣", "date": "2026-12-10", "weekday": "周四", "slot": "R", "from": "r", "to": "y"}
