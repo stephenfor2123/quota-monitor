@@ -7459,3 +7459,4 @@
 {"ts": "12/02/2026 17:15:25", "type": "quota_released", "office": "YLO", "officeName": "元朗", "date": "2026-12-09", "weekday": "周三", "slot": "R", "from": "r", "to": "y"}
 {"ts": "12/02/2026 17:20:25", "type": "quota_shrunk", "office": "YLO", "officeName": "元朗", "date": "2026-12-09", "weekday": "周三", "slot": "R", "from": "y", "to": "r"}
 {"ts": "12/02/2026 17:25:19", "type": "quota_shrunk", "office": "FTO", "officeName": "火炭", "date": "2026-12-03", "weekday": "周四", "slot": "R", "from": "y", "to": "r"}
+{"ts": "12/02/2026 17:30:30", "type": "quota_shrunk", "office": "YLO", "officeName": "元朗", "date": "2026-12-03", "weekday": "周四", "slot": "R", "from": "y", "to": "r"}
