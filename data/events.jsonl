@@ -8203,3 +8203,6 @@
 {"ts": "12/08/2026 13:10:23", "type": "quota_shrunk", "office": "RHK", "officeName": "灣仔", "date": "2026-12-10", "weekday": "周四", "slot": "R", "from": "y", "to": "r"}
 {"ts": "12/08/2026 13:10:23", "type": "quota_shrunk", "office": "RHK", "officeName": "灣仔", "date": "2026-12-17", "weekday": "周四", "slot": "R", "from": "y", "to": "r"}
 {"ts": "12/08/2026 13:10:23", "type": "quota_shrunk", "office": "YLO", "officeName": "元朗", "date": "2026-12-15", "weekday": "周二", "slot": "R", "from": "y", "to": "r"}
+{"ts": "12/08/2026 13:20:21", "type": "quota_shrunk", "office": "RHK", "officeName": "灣仔", "date": "2026-12-16", "weekday": "周三", "slot": "R", "from": "y", "to": "r"}
+{"ts": "12/08/2026 13:20:21", "type": "quota_released", "office": "TMO", "officeName": "屯門", "date": "2026-12-09", "weekday": "周三", "slot": "R", "from": "r", "to": "y"}
+{"ts": "12/08/2026 13:20:21", "type": "quota_shrunk", "office": "YLO", "officeName": "元朗", "date": "2026-12-17", "weekday": "周四", "slot": "R", "from": "y", "to": "r"}
