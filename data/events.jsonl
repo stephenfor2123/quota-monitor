@@ -8615,3 +8615,5 @@
 {"ts": "12/11/2026 18:40:26", "type": "quota_shrunk", "office": "FTO", "officeName": "火炭", "date": "2026-12-15", "weekday": "周二", "slot": "R", "from": "y", "to": "r"}
 {"ts": "12/11/2026 18:55:18", "type": "quota_shrunk", "office": "YLO", "officeName": "元朗", "date": "2026-12-12", "weekday": "周六（周末）", "slot": "R", "from": "y", "to": "r"}
 {"ts": "12/11/2026 18:55:18", "type": "quota_shrunk", "office": "YLO", "officeName": "元朗", "date": "2026-12-15", "weekday": "周二", "slot": "R", "from": "y", "to": "r"}
+{"ts": "12/11/2026 19:10:25", "type": "quota_shrunk", "office": "FTO", "officeName": "火炭", "date": "2026-12-18", "weekday": "周五", "slot": "R", "from": "y", "to": "r"}
+{"ts": "12/11/2026 19:10:25", "type": "quota_shrunk", "office": "YLO", "officeName": "元朗", "date": "2026-12-14", "weekday": "周一", "slot": "R", "from": "y", "to": "r"}
