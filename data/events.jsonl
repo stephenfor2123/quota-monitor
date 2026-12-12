@@ -8696,3 +8696,4 @@
 {"ts": "12/12/2026 14:10:24", "type": "quota_released", "office": "RKO", "officeName": "長沙灣", "date": "2026-12-14", "weekday": "周一", "slot": "R", "from": "r", "to": "y"}
 {"ts": "12/12/2026 14:10:24", "type": "quota_released", "office": "YLO", "officeName": "元朗", "date": "2026-12-15", "weekday": "周二", "slot": "R", "from": "r", "to": "y"}
 {"ts": "12/12/2026 14:15:25", "type": "quota_released", "office": "YLO", "officeName": "元朗", "date": "2026-12-19", "weekday": "周六（周末）", "slot": "R", "from": "r", "to": "y"}
+{"ts": "12/12/2026 14:20:22", "type": "quota_shrunk", "office": "YLO", "officeName": "元朗", "date": "2026-12-19", "weekday": "周六（周末）", "slot": "R", "from": "y", "to": "r"}
