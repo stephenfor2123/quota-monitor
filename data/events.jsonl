@@ -9084,3 +9084,4 @@
 {"ts": "12/16/2026 10:20:34", "type": "quota_shrunk", "office": "FTO", "officeName": "火炭", "date": "2026-12-24", "weekday": "周四", "slot": "R", "from": "y", "to": "r"}
 {"ts": "12/16/2026 10:20:34", "type": "quota_shrunk", "office": "RKO", "officeName": "長沙灣", "date": "2026-12-22", "weekday": "周二", "slot": "R", "from": "y", "to": "r"}
 {"ts": "12/16/2026 10:20:34", "type": "quota_shrunk", "office": "RKO", "officeName": "長沙灣", "date": "2026-12-24", "weekday": "周四", "slot": "R", "from": "y", "to": "r"}
+{"ts": "12/16/2026 10:30:26", "type": "quota_released", "office": "FTO", "officeName": "火炭", "date": "2026-12-24", "weekday": "周四", "slot": "R", "from": "r", "to": "y"}
