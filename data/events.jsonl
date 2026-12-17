@@ -9233,3 +9233,5 @@
 {"ts": "12/17/2026 17:05:19", "type": "quota_shrunk", "office": "YLO", "officeName": "元朗", "date": "2026-12-19", "weekday": "周六（周末）", "slot": "R", "from": "y", "to": "r"}
 {"ts": "12/17/2026 17:10:36", "type": "quota_released", "office": "FTO", "officeName": "火炭", "date": "2026-12-18", "weekday": "周五", "slot": "R", "from": "r", "to": "y"}
 {"ts": "12/17/2026 17:10:36", "type": "quota_released", "office": "RKO", "officeName": "長沙灣", "date": "2026-12-18", "weekday": "周五", "slot": "R", "from": "r", "to": "y"}
+{"ts": "12/17/2026 17:25:21", "type": "quota_shrunk", "office": "RKO", "officeName": "長沙灣", "date": "2026-12-18", "weekday": "周五", "slot": "R", "from": "y", "to": "r"}
+{"ts": "12/17/2026 17:25:21", "type": "quota_shrunk", "office": "YLO", "officeName": "元朗", "date": "2026-12-18", "weekday": "周五", "slot": "R", "from": "y", "to": "r"}
