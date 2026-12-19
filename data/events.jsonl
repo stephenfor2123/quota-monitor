@@ -9301,3 +9301,4 @@
 {"ts": "12/19/2026 13:35:27", "type": "quota_released", "office": "TMO", "officeName": "屯門", "date": "2026-12-21", "weekday": "周一", "slot": "R", "from": "r", "to": "y"}
 {"ts": "12/19/2026 13:35:27", "type": "quota_released", "office": "YLO", "officeName": "元朗", "date": "2026-12-21", "weekday": "周一", "slot": "R", "from": "r", "to": "y"}
 {"ts": "12/19/2026 13:35:27", "type": "quota_released", "office": "YLO", "officeName": "元朗", "date": "2026-12-23", "weekday": "周三", "slot": "R", "from": "r", "to": "y"}
+{"ts": "12/19/2026 13:40:39", "type": "quota_released", "office": "RHK", "officeName": "灣仔", "date": "2026-12-23", "weekday": "周三", "slot": "R", "from": "r", "to": "y"}
