@@ -9500,3 +9500,4 @@
 {"ts": "12/21/2026 20:55:24", "type": "quota_shrunk", "office": "RHK", "officeName": "灣仔", "date": "2026-12-22", "weekday": "周二", "slot": "R", "from": "y", "to": "r"}
 {"ts": "12/21/2026 20:55:24", "type": "quota_shrunk", "office": "RHK", "officeName": "灣仔", "date": "2026-12-30", "weekday": "周三", "slot": "R", "from": "y", "to": "r"}
 {"ts": "12/21/2026 20:55:24", "type": "quota_shrunk", "office": "RTK", "officeName": "將軍澳", "date": "2026-12-29", "weekday": "周二", "slot": "R", "from": "y", "to": "r"}
+{"ts": "12/21/2026 21:10:26", "type": "quota_shrunk", "office": "RTK", "officeName": "將軍澳", "date": "2026-12-22", "weekday": "周二", "slot": "R", "from": "y", "to": "r"}
