@@ -9599,3 +9599,4 @@
 {"ts": "12/22/2026 17:55:26", "type": "quota_shrunk", "office": "RKO", "officeName": "長沙灣", "date": "2026-12-31", "weekday": "周四", "slot": "R", "from": "y", "to": "r"}
 {"ts": "12/22/2026 17:55:26", "type": "quota_shrunk", "office": "RTK", "officeName": "將軍澳", "date": "2026-12-24", "weekday": "周四", "slot": "R", "from": "y", "to": "r"}
 {"ts": "12/22/2026 17:55:26", "type": "quota_released", "office": "TMO", "officeName": "屯門", "date": "2026-12-23", "weekday": "周三", "slot": "R", "from": "r", "to": "y"}
+{"ts": "12/22/2026 18:00:38", "type": "quota_shrunk", "office": "RTK", "officeName": "將軍澳", "date": "2026-12-23", "weekday": "周三", "slot": "R", "from": "y", "to": "r"}
