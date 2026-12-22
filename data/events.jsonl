@@ -9607,3 +9607,4 @@
 {"ts": "12/22/2026 18:15:27", "type": "quota_released", "office": "RHK", "officeName": "灣仔", "date": "2026-12-31", "weekday": "周四", "slot": "R", "from": "r", "to": "y"}
 {"ts": "12/22/2026 18:25:28", "type": "quota_shrunk", "office": "RHK", "officeName": "灣仔", "date": "2026-12-31", "weekday": "周四", "slot": "R", "from": "y", "to": "r"}
 {"ts": "12/22/2026 18:30:37", "type": "quota_shrunk", "office": "TMO", "officeName": "屯門", "date": "2026-12-23", "weekday": "周三", "slot": "R", "from": "y", "to": "r"}
+{"ts": "12/22/2026 20:40:26", "type": "quota_released", "office": "RKO", "officeName": "長沙灣", "date": "2026-12-30", "weekday": "周三", "slot": "R", "from": "r", "to": "y"}
