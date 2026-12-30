@@ -10253,3 +10253,4 @@
 {"ts": "12/30/2026 11:05:26", "type": "quota_released", "office": "RTK", "officeName": "將軍澳", "date": "2027-01-06", "weekday": "周三", "slot": "R", "from": "r", "to": "y"}
 {"ts": "12/30/2026 11:05:26", "type": "quota_released", "office": "RTK", "officeName": "將軍澳", "date": "2027-01-08", "weekday": "周五", "slot": "R", "from": "r", "to": "y"}
 {"ts": "12/30/2026 11:10:31", "type": "quota_released", "office": "YLO", "officeName": "元朗", "date": "2026-12-31", "weekday": "周四", "slot": "R", "from": "r", "to": "y"}
+{"ts": "12/30/2026 11:15:44", "type": "quota_shrunk", "office": "YLO", "officeName": "元朗", "date": "2026-12-31", "weekday": "周四", "slot": "R", "from": "y", "to": "r"}
