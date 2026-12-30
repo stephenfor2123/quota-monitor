@@ -10307,3 +10307,7 @@
 {"ts": "12/30/2026 18:50:29", "type": "quota_released", "office": "RHK", "officeName": "灣仔", "date": "2026-12-31", "weekday": "周四", "slot": "R", "from": "r", "to": "y"}
 {"ts": "12/30/2026 19:05:31", "type": "quota_released", "office": "RKO", "officeName": "長沙灣", "date": "2026-12-31", "weekday": "周四", "slot": "R", "from": "r", "to": "y"}
 {"ts": "12/30/2026 20:10:50", "type": "quota_shrunk", "office": "RKO", "officeName": "長沙灣", "date": "2026-12-31", "weekday": "周四", "slot": "R", "from": "y", "to": "r"}
+{"ts": "12/30/2026 20:40:25", "type": "quota_released", "office": "RHK", "officeName": "灣仔", "date": "2027-01-07", "weekday": "周四", "slot": "R", "from": "r", "to": "y"}
+{"ts": "12/30/2026 20:40:25", "type": "quota_released", "office": "RKO", "officeName": "長沙灣", "date": "2026-12-31", "weekday": "周四", "slot": "R", "from": "r", "to": "y"}
+{"ts": "12/30/2026 20:40:25", "type": "quota_shrunk", "office": "RTK", "officeName": "將軍澳", "date": "2026-12-31", "weekday": "周四", "slot": "R", "from": "y", "to": "r"}
+{"ts": "12/30/2026 20:40:25", "type": "quota_released", "office": "RTK", "officeName": "將軍澳", "date": "2027-01-06", "weekday": "周三", "slot": "R", "from": "r", "to": "y"}
