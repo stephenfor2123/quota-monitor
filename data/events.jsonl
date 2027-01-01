@@ -10449,3 +10449,8 @@
 {"ts": "01/01/2027 10:20:29", "type": "quota_shrunk", "office": "RHK", "officeName": "灣仔", "date": "2027-01-05", "weekday": "周二", "slot": "R", "from": "y", "to": "r"}
 {"ts": "01/01/2027 10:20:29", "type": "quota_shrunk", "office": "TMO", "officeName": "屯門", "date": "2027-01-02", "weekday": "周六（周末）", "slot": "R", "from": "y", "to": "r"}
 {"ts": "01/01/2027 10:35:22", "type": "quota_shrunk", "office": "RKO", "officeName": "長沙灣", "date": "2027-01-04", "weekday": "周一", "slot": "R", "from": "y", "to": "r"}
+{"ts": "01/01/2027 10:50:28", "type": "quota_shrunk", "office": "FTO", "officeName": "火炭", "date": "2027-01-02", "weekday": "周六（周末）", "slot": "R", "from": "y", "to": "r"}
+{"ts": "01/01/2027 10:50:28", "type": "quota_shrunk", "office": "RKO", "officeName": "長沙灣", "date": "2027-01-06", "weekday": "周三", "slot": "R", "from": "y", "to": "r"}
+{"ts": "01/01/2027 10:50:28", "type": "quota_shrunk", "office": "RTK", "officeName": "將軍澳", "date": "2027-01-04", "weekday": "周一", "slot": "R", "from": "y", "to": "r"}
+{"ts": "01/01/2027 10:50:28", "type": "quota_shrunk", "office": "RTK", "officeName": "將軍澳", "date": "2027-01-07", "weekday": "周四", "slot": "R", "from": "y", "to": "r"}
+{"ts": "01/01/2027 10:50:28", "type": "quota_shrunk", "office": "YLO", "officeName": "元朗", "date": "2027-01-02", "weekday": "周六（周末）", "slot": "R", "from": "y", "to": "r"}
